@@ -1,0 +1,14 @@
+{
+  "name": "api-senseguard",
+  "version": "1.0.0",
+  "description": "API para recibir datos del ESP32 y servirlos al dashboard web",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
